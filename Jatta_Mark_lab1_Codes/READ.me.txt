@@ -1,0 +1,49 @@
+# GNSS PVT Estimation using Weighted Least Squares
+
+## Description
+
+This project was developed for the **Satellite Communications Systems Laboratory** at the **University of Padova**.
+
+The project processes raw GNSS measurements collected using the Android GNSS Logger application and estimates the receiver's **Position, Velocity and Time (PVT)** using the **Weighted Least Squares (WLS)** algorithm.
+
+## Features
+
+- Process raw GNSS measurements
+- Compute pseudoranges
+- Estimate receiver position and velocity
+- Calculate PDOP
+- Plot:
+  - Pseudorange vs Time
+  - Pseudorange Rate vs Time
+  - Signal Quality (C/N0)
+  - Receiver Position (East-North)
+  - Receiver Speed vs Time
+  - PDOP vs Time
+
+## Files
+
+- `ProcessGnssMeasScript.m` – Main MATLAB script
+- `getPVT.m` – Computes the PVT solution
+- `getWLSsol.m` – Implements the Weighted Least Squares algorithm
+- `utils/` – Supporting MATLAB functions
+- `demoFiles/` – GNSS log file and RINEX navigation file
+
+## How to Run
+
+1. Open the project in MATLAB.
+2. Set the project folder as the current directory.
+3. Run:
+
+```matlab
+ProcessGnssMeasScript
+```
+
+The program will process the GNSS data and display all result plots.
+
+## Author
+
+**Mark Jatta**
+
+Master's Student, Information Engineering
+
+University of Padova
